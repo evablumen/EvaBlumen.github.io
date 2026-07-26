@@ -41,7 +41,7 @@ _flutter.buildConfig = {"engineRevision":"83675ed27633283e7fc296c8bca22e841224c0
 _flutter.loader.load({
   serviceWorkerSettings: {
     // Use timestamp-based versioning to force updates
-    serviceWorkerVersion: "3437744493" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
+    serviceWorkerVersion: "1377035531" /* Flutter's service worker is deprecated and will be removed in a future Flutter release. */,
   },
   onEntrypointLoaded: async function(engineInitializer) {
     let appRunner = await engineInitializer.initializeEngine();
